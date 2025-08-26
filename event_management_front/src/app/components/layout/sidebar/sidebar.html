@@ -1,0 +1,51 @@
+<div class="flex h-screen">
+  <nav class="w-64 bg-slate-800 text-slate-100 flex flex-col justify-between">
+    <div>
+      <h5 class="text-lg font-bold p-6">Event Management</h5>
+      <ul class="space-y-2">
+        <!-- Dashboard -->
+        <li>
+          <a routerLink="/dashboard" routerLinkActive="bg-slate-700 text-white"
+            [routerLinkActiveOptions]="{ exact: true }"
+            class="flex items-center px-3 py-2 rounded hover:bg-slate-700 transition">
+            <!-- Heroicons: Chart Bar -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mr-2 text-indigo-300" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18M9 17V9m4 8v-4m4 4V5" />
+            </svg>
+            Dashboard
+          </a>
+        </li>
+
+        <!-- Events -->
+        <li>
+          <a routerLink="/events" routerLinkActive="bg-slate-700 text-white"
+            class="flex items-center px-3 py-2 rounded hover:bg-slate-700 transition">
+            <!-- Heroicons: Calendar -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mr-2 text-indigo-300" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7H3v12a2 2 0 002 2z" />
+            </svg>
+            Events
+          </a>
+        </li>
+        <!-- Logout -->
+        <li>
+          <a (click)="logout()"
+            class="flex items-center px-3 py-2 rounded hover:bg-slate-700 transition cursor-pointer">
+            <!-- Heroicons: Logout -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mr-2 text-indigo-300" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0013.5 3h-7.5A2.25 2.25 0
+                       003.75 5.25v13.5A2.25 2.25 0 006 21h7.5a2.25
+                       2.25 0 002.25-2.25V15M18 12h-6m0
+                       0l2.25-2.25M12 12l2.25 2.25" />
+            </svg>
+            Logout
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</div>

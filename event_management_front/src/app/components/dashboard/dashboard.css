@@ -1,0 +1,20 @@
+.usertd {
+  padding-left: 1rem;   /* px-4 */
+  padding-right: 1rem;
+  padding-top: 0.5rem;  /* py-2 */
+  padding-bottom: 0.5rem;
+  border-width: 1px;    /* border */
+  border-color: #d1d5db; /* border-gray-300 */
+  border-style: solid;
+}
+
+.userth{
+  padding-left: 1rem;     /* px-4 */
+  padding-right: 1rem;
+  padding-top: 0.5rem;    /* py-2 */
+  padding-bottom: 0.5rem;
+  border-width: 1px;      /* border */
+  border-color: #d1d5db;  /* border-gray-300 */
+  border-style: solid;
+  text-align: left;
+}

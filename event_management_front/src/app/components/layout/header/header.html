@@ -1,0 +1,36 @@
+<!-- Left: Logo & Hamburger -->
+      <div class="flex items-center space-x-4">
+
+      </div>
+
+      <!-- Right: User Menu -->
+      <div class="flex items-center space-x-4">
+        <div class="relative" (click)="toggleUserMenu()">
+          <button
+            class="flex items-center space-x-2 focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-md">
+            <!-- User Avatar SVG -->
+            <svg class="w-8 h-8 rounded-full bg-gray-200 p-1" viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="12" cy="8" r="4" class="text-gray-400"/>
+              <path d="M4 20c0-4 8-4 8-4s8 0 8 4" class="text-gray-400"/>
+            </svg>
+
+            <!-- User Name -->
+            <span class="hidden xl:inline-block font-medium text-gray-700">{{ userName() }}</span>
+          </button>
+
+          <!-- Dropdown Menu -->
+          <div
+            *ngIf="userMenuOpen"
+            class="absolute right-0 mt-2 w-48 bg-white border border-gray-200 rounded-md shadow-lg z-50">
+            <h6 class="px-4 py-2 text-gray-500 text-sm">Welcome!</h6>
+            <a (click)="logout()"
+              class="flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100">
+              <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M17 16l4-4m0 0l-4-4m4 4H7"></path>
+              </svg>
+              Logout
+            </a>
+          </div>
+        </div>
+      </div>
+

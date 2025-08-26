@@ -1,0 +1,28 @@
+<div class="w-full">
+     <div class="flex flex-wrap items-center justify-between">
+       <div class="flex items-center">
+       <a *ngIf="bcdata?.back" [routerLink]="bcdata.back" class="text-gray-600 hover:text-green-900 me-2">
+       <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 10">
+    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5H1m0 0 4 4M1 5l4-4"/>
+</svg>
+      </a>
+
+        <h4 class="text-lg font-semibold text-gray-800">{{ bcdata.page_title }}</h4>
+      </div>
+
+       <div *ngIf="(bcdata?.links || []).length > 0" class="text-sm text-gray-500">
+        <ol class="flex flex-wrap gap-2">
+          <li *ngFor="let link of bcdata.links"
+              class="flex items-center"
+              [ngClass]="{ 'font-semibold text-gray-800': link.active_link }">
+
+            <ng-container *ngIf="link.link; else plainText">
+              <a [routerLink]="link.link" class="hover:underline">{{ link.page }}</a>
+            </ng-container>
+            <ng-template #plainText>{{ link.page }}</ng-template>
+          </li>
+        </ol>
+      </div>
+    </div>
+
+</div>
